@@ -1,0 +1,122 @@
+@font-face {
+    font-family: 'San Francisco Pro';
+    src: url(SFPRODISPLAYREGULAR.OTF);
+}
+
+html {
+    font-family: 'San Francisco Pro';
+}
+
+/* Calculator Container */
+#calculator-container {
+    background-color: rgb(0, 0, 0);
+    border-radius: 50px;
+    min-height: 800px;
+    max-width: 400px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Output Display */
+#output {
+    color: #fbfbfb;
+    font-size: 80px;
+    position: absolute;
+    right: 0;
+    top: 200px;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    text-align: right;
+    box-sizing: border-box;
+    padding-right: 35px;
+    margin: 0;
+}
+
+#gray-output {
+    color:#505053;
+    font-size: 30px;
+    position: absolute;
+    right: 0;
+    top: 165px;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    text-align: right;
+    box-sizing: border-box;
+    padding-right: 35px;
+    margin: 0;
+    
+}
+
+/* Buttons - General */
+button {
+    font-family: 'San Francisco Pro';
+    font-size: 30px;
+    max-width: 70px;
+    min-height: 70px;
+    border-radius: 50%;
+    border: none;
+    transition: background-color 0.2s;
+}
+
+/* Number Buttons */
+.num-btn {
+    background-color: #333333;
+    color: #d6d6d6;
+}
+
+/* Zero Button (spans two columns) */
+#zero-btn {
+    grid-column: span 2;
+    min-width: 162px;
+    border-radius: 50px;
+    padding-right: 95px;
+}
+
+/* Operator and Equals Buttons */
+.operator-btn,
+#equals-btn {
+    background-color: #fe8300;
+    color: #fffdd5;
+    font-size: 50px;
+    padding-bottom: 7px;
+    min-width: 70px;
+}
+
+.gray-btn {
+    font-size: 30px;
+    min-width: 70px;
+    min-height: 70px;
+    border-radius: 50%;
+    background-color: #a5a5a5;
+    color: #2a2a2a;
+    border: none;
+    margin-left: 19px !important;
+}
+/* Clear Button */
+#clear-btn {
+    margin-top: 300px;
+    margin-left: 20px;
+}
+
+#plus-or-minus {
+    margin-left:20px;
+}
+
+/* Number Buttons Grid */
+#num-btns {
+    margin-left: 20px;
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 260px;
+}
+
+/* Operator Buttons Grid */
+#operation-btns {
+    display: grid;
+    margin-left: 305px;
+    margin-top: -412px;
+    gap: 15px;
+}

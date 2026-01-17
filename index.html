@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculator App</title>
+        <link rel="stylesheet" href="./stylesheet.css">
+        
+    </head>
+    <body>
+        <audio id="button-sound" src="click.mp3" preload="auto"></audio>
+        <div id="calculator-container">
+            <p id="gray-output">0</p>
+            <p id="output">0</p>
+            <button id="clear-btn" class="gray-btn ">AC</button>
+            <button id="plus-or-minus" class="gray-btn num-btn">⁺⁄₋</button>
+            <button id="plus-or-minus" class="gray-btn num-btn">%</button>
+            <div id="num-btns">
+                <button class="num-btn">7</button>
+                <button class="num-btn">8</button>
+                <button class="num-btn">9</button>
+                <button class="num-btn">4</button>
+                <button class="num-btn">5</button>
+                <button class="num-btn">6</button>
+                <button class="num-btn">1</button>
+                <button class="num-btn">2</button>
+                <button class="num-btn">3</button> 
+                <button class="num-btn" id="zero-btn">0</button>
+                <button class="num-btn">.</button>          
+            </div>  
+            <div id="operation-btns">
+                <button class="operator-btn" data-operation="divide">÷</button>
+                <button class="operator-btn" data-operation="multiply">×</button>
+                <button class="operator-btn" data-operation="subtract">-</button>
+                <button class="operator-btn" data-operation="add">+</button> 
+                <button id="equals-btn">=</button>
+            </div>
+        </div>
+    </body>
+    <script src="./script.js"></script>
+</html>
